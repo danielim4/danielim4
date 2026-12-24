@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 132">
+<title>lua-calculator</title>
+<rect width="800" height="132" rx="16" fill="#101010"/>
+<g stroke="#ffd700" stroke-width="4" fill="none" stroke-linecap="round">
+<rect x="30" y="28" width="62" height="76" rx="9"/>
+<path d="M44 44H78M45 66H57M51 60V72M69 66H79M46 84L55 93M55 84L46 93M69 84H79M69 92H79M733 80L765 48H741M765 48V72"/>
+</g>
+<text x="122" y="56" font-family="monospace" font-size="29" font-weight="bold" fill="#ffd700">lua-calculator</text>
+<text x="122" y="92" font-family="sans-serif" font-size="19" fill="#eee">A Lua calculator for practicing programming fundamentals.</text>
+</svg>
