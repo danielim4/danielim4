@@ -1,0 +1,84 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: '27 4 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - name: Generate both themes
+        # Signed commit with the same svg-only tree as v3.4.1.
+        uses: Platane/snk/svg-only@3202fa1fd953af45b981536db116cfa3517bcda7
+        env:
+          FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#594614&color_dots=#25252514,#FFD700,#D4A017,#997300,#594614
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FFD700&color_dots=#252525,#594614,#997300,#D4A017,#FFD700
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: snake
+          path: dist
+
+      - name: Update only the two SVGs on output
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for image in dist/snake.svg dist/snake-dark.svg; do
+            grep -q '<svg ' "$image"
+            grep -q '@keyframes' "$image"
+            grep -q '</svg>' "$image"
+          done
+
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper
+          export GIT_CONFIG_VALUE_0='!f() { echo username=x-access-token; echo "password=$GITHUB_TOKEN"; }; f'
+          git init -q -b output site
+          cd site
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          remote=$(git ls-remote --heads origin refs/heads/output)
+          if [[ -n "$remote" ]]; then
+            git fetch --depth=1 --no-tags origin refs/heads/output
+            git update-ref refs/heads/output FETCH_HEAD
+            git read-tree HEAD
+          fi
+          cp ../dist/snake{,-dark}.svg .
+          git add -- snake.svg snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Both themes are current."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh contribution snake'
+          git push origin HEAD:refs/heads/output
