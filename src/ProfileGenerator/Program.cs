@@ -10,18 +10,18 @@ if (args is ["test", ..])
     await Tests.Run();
     return;
 }
-if (args is not ["repos" or "calendar", _, ..] || args.Length > 3)
-    throw new ArgumentException("Usage: repos|calendar OUTPUT [FIXTURES] or test");
+if (args is not ["repos" or "calendar" or "achievements", _, ..] || args.Length > 3)
+    throw new ArgumentException("Usage: repos|calendar|achievements OUTPUT [FIXTURES] or test");
 
 using var client = new HttpClient(new HttpClientHandler { AllowAutoRedirect = false })
 {
     BaseAddress = new Uri("https://api.github.com/"), Timeout = TimeSpan.FromSeconds(35)
 };
 client.DefaultRequestHeaders.UserAgent.ParseAdd("danielim4-profile/1");
-if (args.Length == 2)
+if (args.Length == 2 && args[0] != "achievements")
     client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer",
         Environment.GetEnvironmentVariable("GITHUB_TOKEN") ?? throw new InvalidOperationException("Missing GITHUB_TOKEN"));
-else
+else if (args.Length == 3)
     Console.WriteLine("Offline input: " + args[2]);
 
 async Task<JsonElement> Load(string key, string path, string? query = null) =>
@@ -39,7 +39,13 @@ void Save(string name, string svg)
     Console.WriteLine($"Validated {file}");
 }
 
-if (args[0] == "repos")
+if (args[0] == "achievements")
+{
+    var html = args.Length == 3 ? await File.ReadAllTextAsync(Path.Combine(args[2], "profile.html"))
+        : await Api.Fetch(client, "https://github.com/danielim4", null, 1000, content => content.ReadAsStringAsync());
+    Save("achievements", Achievements.Render(html));
+}
+else if (args[0] == "repos")
 {
     int count = 0, stars = 0;
     var bytes = new Dictionary<string,long>();
@@ -97,7 +103,10 @@ static class Api
         return days;
     }
 
-    public static async Task<JsonElement> Read(HttpClient http, string path, string? query = null, int delayMs = 1000)
+    public static Task<JsonElement> Read(HttpClient http, string path, string? query = null, int delayMs = 1000) =>
+        Fetch(http, path, query, delayMs, content => content.ReadFromJsonAsync<JsonElement>());
+
+    public static async Task<T> Fetch<T>(HttpClient http, string path, string? query, int delayMs, Func<HttpContent,Task<T>> parse)
     {
         for (int attempt = 1; ; attempt++)
         {
@@ -111,7 +120,7 @@ static class Api
                 if (status >= 400 && status < 500 && status != 408)
                     throw new InvalidOperationException($"GitHub returned {status} on {path}");
                 response.EnsureSuccessStatusCode();
-                return await response.Content.ReadFromJsonAsync<JsonElement>();
+                return await parse(response.Content);
             }
             catch (Exception e) when (attempt < 3 && e is HttpRequestException or TaskCanceledException or JsonException)
             {

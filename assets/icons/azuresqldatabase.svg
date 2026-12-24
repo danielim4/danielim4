@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72"><title>SQL</title><rect x="4" y="4" width="64" height="64" rx="16" fill="#fafafa" stroke="#d4a017" stroke-width="1.5"/><g transform="translate(12 12)"><svg width="48" height="48" fill="#111" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 60 60"><title>SQL</title><g transform="translate(12 12)"><svg width="48" height="48" fill="#111" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
     <defs>
         <radialGradient id="b" cx="9.36" cy="10.57" fx="9.36" fy="10.57" r="7.07" gradientTransform="matrix(73.03125 0 0 37.1875 29.797 56.535)">
             <stop offset="0" style="stop-color:#f2f2f2;stop-opacity:1"/>

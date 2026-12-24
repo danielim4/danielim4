@@ -50,6 +50,18 @@ static class Tests
         Check(Cards.Streak(days) == (1,2));
         Check(Cards.Repos(0,0,new()).Contains("No language data"));
         XDocument.Parse(Cards.Repos(1,0,new() { ["A&B"] = 5, ["<Lang>"] = 8 }));
+        const string start = "<span class='vcard-username'>danielim4</span>";
+        const string end = "js-pinned-items-reorder-container";
+        const string badge = """<img data-hovercard-type="achievement" data-hovercard-url="/users/danielim4/achievements/test/detail" alt="Achievement: Test &amp; check">""";
+        Check(!Achievements.Render(start + end).Contains("★"));
+        var rendered = Achievements.Render(start + badge + badge + end);
+        Check(rendered.Count(c => c == '★') == 1 && rendered.Contains("Test &amp; check"));
+        XDocument.Parse(rendered);
+        foreach (var html in new[] { "<html>Error</html>", start + "tab=achievements" + end })
+        {
+            try { Achievements.Render(html); throw new Exception("Unrecognized profile accepted"); }
+            catch (InvalidDataException) { }
+        }
         Console.WriteLine("All tests passed");
     }
 }

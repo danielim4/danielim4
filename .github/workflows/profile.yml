@@ -37,9 +37,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: dotnet run --project src/ProfileGenerator -c Release --no-build -- calendar fresh
+      - name: Public achievements
+        if: "!cancelled() && steps.build.outcome == 'success'"
+        id: achievements
+        run: dotnet run --project src/ProfileGenerator -c Release --no-build -- achievements fresh
       - name: Publish valid changes
         if: "!cancelled() && steps.build.outcome == 'success'"
         env:
+          ACHIEVEMENTS: ${{ steps.achievements.outcome }}
           REPOS: ${{ steps.repos.outcome }}
           CALENDAR: ${{ steps.calendar.outcome }}
         run: bash .github/publish.sh
