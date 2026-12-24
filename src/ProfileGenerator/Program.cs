@@ -47,6 +47,9 @@ if (args[0] == "achievements")
 }
 else if (args[0] == "repos")
 {
+    var user = await Load("user", "users/danielim4");
+    int followers = user.GetProperty("followers").GetInt32();
+    int following = user.GetProperty("following").GetInt32();
     int count = 0, stars = 0;
     var bytes = new Dictionary<string,long>();
     for (int page = 1; ; page++)
@@ -65,8 +68,8 @@ else if (args[0] == "repos")
         }
         if (repos.GetArrayLength() < 100) break;
     }
-    Save("repos-mobile", Cards.Repos(count, stars, bytes, true));
-    Save("repos", Cards.Repos(count, stars, bytes));
+    Save("repos-mobile", Cards.Repos(count, stars, followers, following, bytes, true));
+    Save("repos", Cards.Repos(count, stars, followers, following, bytes));
 }
 else
 {
@@ -83,7 +86,8 @@ else
     if (args.Length == 2 && days[^1].Date != today) throw new InvalidDataException("Stale calendar");
     Save("activity-mobile", Cards.Activity(days, true));
     Save("activity", Cards.Activity(days));
-    Save("snake", Cards.Snake(days));
+    Save("snake", Snake.Render(days, false));
+    Save("snake-dark", Snake.Render(days, true));
 }
 
 record Day(DateOnly Date, int Count);

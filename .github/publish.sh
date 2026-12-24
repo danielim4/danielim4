@@ -17,7 +17,7 @@ if [[ -n "$remote" ]]; then
 else
   git read-tree --empty
 fi
-for file in repos.svg repos-mobile.svg activity.svg activity-mobile.svg snake.svg achievements.svg; do
+for file in repos.svg repos-mobile.svg activity.svg activity-mobile.svg snake.svg snake-dark.svg achievements.svg; do
   status=$CALENDAR
   if [[ "$file" == achievements.svg ]]; then status=$ACHIEVEMENTS; fi
   if [[ "$file" == repos*.svg ]]; then status=$REPOS; fi

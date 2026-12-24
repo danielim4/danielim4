@@ -1,14 +1,9 @@
 <a href="https://github.com/danielim4"><img src="assets/banners/road.svg" width="100%" alt="Daniel Lima · @danielim4"></a>
 
-<h2 align="center">Hello, world!</h2>
+<h3 align="center">Hello, world!</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=danielim4&amp;color=806000&amp;style=flat-square" alt="Profile views" height="20">
-</p>
-
-<p align="center">
-  Software development, mathematics and a little bit of everything.<br>
-  Currently studying C# and .NET.
 </p>
 
 <p align="center">
@@ -16,6 +11,16 @@
   <a href="https://www.youtube.com/channel/UCgY9JddHT1Jzmii753KpePQ"><img src="assets/icons/youtube.svg" width="40" alt="YouTube" title="YouTube"></a>
   <a href="https://discord.com/users/683324657096851467"><img src="assets/icons/discord.svg" width="40" alt="Discord · danielim4" title="Discord · danielim4"></a>
   <a href="https://steamcommunity.com/profiles/76561199535073922/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/steam-dark.svg"><img src="assets/icons/steam.svg" width="40" alt="Steam" title="Steam"></picture></a>
+</p>
+
+<p align="center">
+  Software development, mathematics and a little bit of everything.<br><br>
+  Currently studying C# and .NET.
+</p>
+
+<p align="center">
+  <img src="assets/icons/br.svg" width="26" alt="Portuguese" title="Portuguese">&nbsp;&nbsp;
+  <img src="assets/icons/us.svg" width="26" alt="English" title="English">
 </p>
 
 <h3 align="center">Programming Languages</h3>
@@ -67,25 +72,26 @@
   Information Systems
 </p>
 
-<h2 align="center">Languages</h2>
-
-<h3 align="center">Portuguese &nbsp; · &nbsp; English</h3>
-
 <p align="center">
   <a href="https://github.com/danielim4"><img src="https://raw.githubusercontent.com/danielim4/danielim4/output/achievements.svg" width="620" alt="GitHub"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/danielim4/danielim4/output/snake.svg" width="690" alt="Contribution Snake">
-</p>
-
-<p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/danielim4/danielim4/output/repos-mobile.svg">
-    <img width="690" src="https://raw.githubusercontent.com/danielim4/danielim4/output/repos.svg" alt="GitHub Stats · Most Used Languages">
+    <img width="820" src="https://raw.githubusercontent.com/danielim4/danielim4/output/repos.svg" alt="GitHub Stats · Most Used Languages">
   </picture><br>
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/danielim4/danielim4/output/activity-mobile.svg">
-    <img width="690" src="https://raw.githubusercontent.com/danielim4/danielim4/output/activity.svg" alt="GitHub Streak · Activity Graph">
+    <img width="820" src="https://raw.githubusercontent.com/danielim4/danielim4/output/activity.svg" alt="Contribution Streak · Activity over the last 31 days">
+  </picture>
+</p>
+
+<h2 align="center">Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielim4/danielim4/output/snake-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/danielim4/danielim4/output/snake.svg" alt="Animated contribution snake">
   </picture>
 </p>

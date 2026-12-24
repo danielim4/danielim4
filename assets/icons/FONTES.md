@@ -7,3 +7,5 @@ As marcas identificam projetos, plataformas e a universidade. Seus direitos pert
 - [Logotipo .NET](https://github.com/dotnet/brand/blob/91845f6ddf2123b3bb1bfd1b6a386d9ce02b43aa/logo/dotnet-logo.svg), copyright dos autores de .NET, conforme as [diretrizes de marca](https://github.com/dotnet/brand).
 - [Recursos oficiais do .NET MAUI](https://github.com/dotnet/maui/tree/ad1c87ea8974a3919c3ef5d8fc1fd1c30797732e/Assets), [licença MIT](LICENSE-maui.txt). Os PNGs originais estão embutidos em SVG. O arquivo icon.png representa MAUI. Para ASP.NET Core, aspnet-icon.png é o símbolo de família .NET fornecido pelo projeto para ASP.NET.
 - [Marca da USP publicada pelo IME](https://www.ime.usp.br/media/Logo-USP-1-1024x415.png). O PNG original transparente é usado no tema claro. O tema escuro usa a mesma silhueta em negativo, sem fundo. Ver [identidade visual da Universidade de São Paulo](https://scs.usp.br/identidadevisual/identidade-visual-referencias-de-elementos-visuais/).
+
+- Bandeiras do Brasil e dos Estados Unidos em 4:3 de [flag-icons v7.3.2](https://github.com/lipis/flag-icons/tree/v7.3.2/flags/4x3), [licença MIT](LICENSE-flags.txt).
