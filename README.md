@@ -26,12 +26,9 @@ Currently studying C# and .NET.
 
 <p>
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="assets/icons/csharp.svg" width="44" alt="C#" title="C#"></a>
-  <a href="https://www.open-std.org/jtc1/sc22/wg14/"><img src="assets/icons/c.svg" width="44" alt="C" title="C"></a>
   <a href="https://isocpp.org/std/the-standard"><img src="assets/icons/cplusplus.svg" width="44" alt="C++" title="C++"></a>
   <a href="https://www.lua.org/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/lua-dark.svg"><img src="assets/icons/lua.svg" width="44" alt="Lua" title="Lua"></picture></a>
   <a href="https://doc.rust-lang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rust-dark.svg"><img src="assets/icons/rust.svg" width="44" alt="Rust" title="Rust"></picture></a>
-  <a href="https://learn.microsoft.com/en-us/sql/t-sql/language-reference"><img src="assets/icons/azuresqldatabase.svg" width="44" alt="SQL" title="SQL"></a>
-  <a href="https://www.gnu.org/software/bash/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark.svg"><img src="assets/icons/bash.svg" width="44" alt="Bash" title="Bash"></picture></a>
 </p>
 
 #### .NET Ecosystem
