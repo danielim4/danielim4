@@ -8,8 +8,8 @@ Software development, mathematics and a little bit of everything.
 Currently studying C# and .NET.
 
 <p>
-  <a href="https://www.linkedin.com/in/danielim4/"><img align="right" src="assets/icons/linkedin.svg" width="40" alt="LinkedIn" title="LinkedIn"></a>
-  <a href="https://www.youtube.com/channel/UCgY9JddHT1Jzmii753KpePQ"><img align="right" src="assets/icons/youtube.svg" width="40" alt="YouTube" title="YouTube"></a>
+  <a href="https://www.linkedin.com/in/danielim4/"><img align="right" src="assets/icons/linkedin.svg" width="36" height="40" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="https://www.youtube.com/channel/UCgY9JddHT1Jzmii753KpePQ"><img align="right" src="assets/icons/youtube.svg" width="36" height="40" alt="YouTube" title="YouTube"></a>
   <a href="https://www.usp.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/usp-dark.svg"><img align="left" src="assets/icons/usp.png" width="83" alt="USP" title="Universidade de São Paulo"></picture></a>
   <strong>University of São Paulo (USP)</strong><br>
   Information Systems
