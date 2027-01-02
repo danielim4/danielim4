@@ -8,16 +8,11 @@ Software development, mathematics and a little bit of everything.
 Currently studying C# and .NET.
 
 <p>
+  <a href="https://www.linkedin.com/in/danielim4/"><img align="right" src="assets/icons/linkedin.svg" width="40" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="https://www.youtube.com/channel/UCgY9JddHT1Jzmii753KpePQ"><img align="right" src="assets/icons/youtube.svg" width="40" alt="YouTube" title="YouTube"></a>
   <a href="https://www.usp.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/usp-dark.svg"><img align="left" src="assets/icons/usp.png" width="83" alt="USP" title="Universidade de São Paulo"></picture></a>
   <strong>University of São Paulo (USP)</strong><br>
   Information Systems
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/danielim4/"><img src="assets/icons/linkedin.svg" width="40" alt="LinkedIn" title="LinkedIn"></a>
-  <a href="https://www.youtube.com/channel/UCgY9JddHT1Jzmii753KpePQ"><img src="assets/icons/youtube.svg" width="40" alt="YouTube" title="YouTube"></a>
-  <a href="https://discord.com/users/683324657096851467"><img src="assets/icons/discord.svg" width="40" alt="Discord · danielim4" title="Discord · danielim4"></a>
-  <a href="https://steamcommunity.com/profiles/76561199535073922/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/steam-dark.svg"><img src="assets/icons/steam.svg" width="40" alt="Steam" title="Steam"></picture></a>
 </p>
 
 ### Technologies & Tools
@@ -26,9 +21,8 @@ Currently studying C# and .NET.
 
 <p>
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="assets/icons/csharp.svg" width="44" alt="C#" title="C#"></a>
-  <a href="https://isocpp.org/std/the-standard"><img src="assets/icons/cplusplus.svg" width="44" alt="C++" title="C++"></a>
-  <a href="https://www.lua.org/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/lua-dark.svg"><img src="assets/icons/lua.svg" width="44" alt="Lua" title="Lua"></picture></a>
   <a href="https://doc.rust-lang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rust-dark.svg"><img src="assets/icons/rust.svg" width="44" alt="Rust" title="Rust"></picture></a>
+  <a href="https://docs.python.org/3/"><img src="assets/icons/python.svg" width="44" alt="Python" title="Python"></a>
 </p>
 
 #### .NET Ecosystem
@@ -55,9 +49,13 @@ Currently studying C# and .NET.
   <a href="https://docs.docker.com/"><img src="assets/icons/docker.svg" width="44" alt="Docker" title="Docker"></a>
   <a href="https://git-scm.com/doc"><img src="assets/icons/git.svg" width="44" alt="Git" title="Git"></a>
   <a href="https://docs.github.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github.svg" width="44" alt="GitHub" title="GitHub"></picture></a>
+  <a href="https://docs.github.com/en/actions"><img src="assets/icons/githubactions.svg" width="44" alt="GitHub Actions" title="GitHub Actions"></a>
   <a href="https://docs.kernel.org/"><img src="assets/icons/linux.svg" width="44" alt="Linux" title="Linux"></a>
+  <a href="https://www.gnu.org/software/bash/manual/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark.svg"><img src="assets/icons/bash.svg" width="44" alt="Bash" title="Bash"></picture></a>
   <a href="https://www.jetbrains.com/help/rider/"><img src="assets/icons/rider.svg" width="44" alt="JetBrains Rider" title="JetBrains Rider"></a>
+  <a href="https://www.jetbrains.com/help/pycharm/"><img src="assets/icons/pycharm.svg" width="44" alt="JetBrains PyCharm" title="JetBrains PyCharm"></a>
   <a href="https://code.visualstudio.com/docs"><img src="assets/icons/vscode.svg" width="44" alt="Visual Studio Code" title="Visual Studio Code"></a>
+  <a href="https://docs.arduino.cc/software/ide/"><img src="assets/icons/arduino.svg" width="44" alt="Arduino IDE" title="Arduino IDE"></a>
 </p>
 
 <picture>
