@@ -55,7 +55,6 @@ Currently studying C# and .NET.
   <a href="https://www.jetbrains.com/help/rider/"><img src="assets/icons/rider.svg" width="44" alt="JetBrains Rider" title="JetBrains Rider"></a>
   <a href="https://www.jetbrains.com/help/pycharm/"><img src="assets/icons/pycharm.svg" width="44" alt="JetBrains PyCharm" title="JetBrains PyCharm"></a>
   <a href="https://code.visualstudio.com/docs"><img src="assets/icons/vscode.svg" width="44" alt="Visual Studio Code" title="Visual Studio Code"></a>
-  <a href="https://docs.arduino.cc/software/ide/"><img src="assets/icons/arduino.svg" width="44" alt="Arduino IDE" title="Arduino IDE"></a>
 </p>
 
 <picture>
